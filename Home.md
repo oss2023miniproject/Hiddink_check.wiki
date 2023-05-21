@@ -12,18 +12,18 @@
 </div>
 
 
-## 1. 기능
+## 1. ⚽️ 서비스 기능
 
-- ### [서비스상세](서비스상세)
-- ### [기능구현](기능구현)
+- ### [⚽️서비스상세⚽️](서비스상세)
+- ### [⚽️기능구현⚽️](기능구현)
 - ### [[⚽️ 풋볼 메뉴 함수의 구성⚽️](https://github.com/oss2023miniproject/Hiddink_check/wiki/%E2%9A%BD%EF%B8%8F-%ED%92%8B%EB%B3%BC-%EB%A9%94%EB%89%B4-%ED%95%A8%EC%88%98%EC%9D%98-%EA%B5%AC%EC%84%B1%E2%9A%BD%EF%B8%8F)]
 
 ## 2. 협업
-- ### [협업 컨밴션](https://github.com/oss2023miniproject/Hiddink_check/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B0%B4%EC%85%98)
+- ### [👤협업 컨밴션👤](https://github.com/oss2023miniproject/Hiddink_check/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B0%B4%EC%85%98)
 <br/>
 
-## 3. Timeline
+## 3. 🦊Timeline🦊
 - ### [참조](참조)
 - ### [[👥👥협업 중 일어났던 issue👥👥](https://github.com/oss2023miniproject/Hiddink_check/wiki/%F0%9F%91%A5%F0%9F%91%A5%ED%98%91%EC%97%85-%EC%A4%91-%EC%9D%BC%EC%96%B4%EB%82%AC%EB%8D%98-issue%F0%9F%91%A5%F0%9F%91%A5)]
 ## 4. 개발자
-- ### [개발자](개발자)
+- ### [👤개발자👤](개발자)
