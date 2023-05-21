@@ -1,3 +1,7 @@
+<p align="center"><img src="https://cdn-icons-png.flaticon.com/512/2833/2833250.png" height="300px" width="300px"></p>
+
+
+
 #### 1. 왜 struct의 구성을 3가지로 나누어서 구성을 해야하나? 👥👥👥👥
 - ##### struct하나를 통해서 구성을 하려 했지만 히딩크, 풋살 사용자들의 전반적인 문제점을 듣고 난 후 해당 부분만 만드는 것이 더 효율적이라는 것을 알게 되었습니다. 
 
