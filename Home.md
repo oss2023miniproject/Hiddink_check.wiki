@@ -16,7 +16,7 @@
 
 - ### [서비스상세](서비스상세)
 - ### [기능구현](기능구현)
-- ### [프로그램 사용설명서](프로그램 사용설명서)
+- ### [[⚽️ 풋볼 메뉴 함수의 구성⚽️](https://github.com/oss2023miniproject/Hiddink_check/wiki/%E2%9A%BD%EF%B8%8F-%ED%92%8B%EB%B3%BC-%EB%A9%94%EB%89%B4-%ED%95%A8%EC%88%98%EC%9D%98-%EA%B5%AC%EC%84%B1%E2%9A%BD%EF%B8%8F)](프로그램 사용설명서)
 - ### [👥👥협업 중 일어났던 issue👥👥](👥👥협업 중 일어났던 issue👥👥)
 
 <br/>
